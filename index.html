@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+   <link rel="stylesheet" href="style.css">
+  <title>Carta</title>
+</head>
+<body>
+  <audio id="musica" loop>
+    <source src="luna-unplugged.mp3" type="audio/mpeg"> 
+    Tu navegador no soporta audio.
+  </audio>
+  <h1>Feliz Aniversario 💓</h1>
+  <p class="psorpresa">Una pequeña sorpresa para mi amochito...</p>
+  <div class="contenedor" id="AbrirContenedor">
+    <div class="superior"></div>
+      <div class="mensaje">
+        Tú sabes mi niña que soy medio malo para este tipo de detalles, a veces soy muy malo para expresar lo que siento en palabras, 
+        pero voy a hablar con el corazón en la mano❤️princesa te quiero agradecer por todo lo que hemos vivido en estos 4 años, 
+        han pasado muchas cosas, yo sé que han habido muchos retos, muchas caídas, pero han sido muchas más alegrías a tu lado mi vida, 
+        quiero decirte que estoy muy orgulloso de ti, de la niña en la que te estás convirtiendo día a día, quiero decirte que 
+        siempre te voy a apoyar en todo lo que te propongas a hacer(pequeño paréntesis para decirte que la labor que haces 
+        con los perritos es hermosa, y siempre te voy a apoyar, también te quiero decir pequeña que hay ocasiones en las que 
+        no se podrá hacer mucho por qué hay mucha gente mala en el mundo, pero con que siempre pongas un granito de arena es muchísimo 
+        corazón❤️)ahora si seguimos jsjsjs, gracias por nunca dejarme solo preciosa, a pesar de que a veces no soy el mejor novio, 
+        sé que me faltan muchas cosas para mejorar y te prometo que las voy a trabajar por qué no me veo con nadie más en un 
+        futuro amor, solo quiero que seas tú❤️gracias por estos 4 años tan grandiosos, maravillosos , hermosos juntos💕
+        <p>Dali</p>
+      </div>
+      <div class="carta"><i class='bx bxs-heart'></i></div>
+  </div>
+  <div class="botones">
+    <button class="boton" id="Abrir">Abrir</button>
+    <button class="boton" id="Cerrar">Cerrar</button>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    const abrirBtn = document.getElementById("Abrir");
+    const carta = document.getElementById("AbrirContenedor");
+    const audio = document.getElementById("musica");
+
+    abrirBtn.addEventListener("click", () => {
+      audio.play(); 
+    });
+
+    carta.addEventListener("click", () => {
+      audio.play();
+    });
+  </script>
+</body>
+</html>
